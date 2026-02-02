@@ -1,0 +1,36 @@
+{
+  "name": "defender-game",
+  "version": "1.0.0",
+  "description": "\"Browser based game\"",
+  "keywords": [
+    "game"
+  ],
+  "homepage": "https://github.com/AlekseyGarev/homework_npm_1#readme",
+  "bugs": {
+    "url": "https://github.com/AlekseyGarev/homework_npm_1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AlekseyGarev/homework_npm_1.git"
+  },
+  "license": "ISC",
+  "author": "AlekseyGarev",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "build": "babel src -d dist",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.28.6",
+    "@babel/core": "^7.29.0",
+    "@babel/preset-env": "^7.29.0",
+    "@eslint/js": "^9.39.2",
+    "eslint": "^9.39.2",
+    "eslint-plugin-react": "^7.37.5",
+    "globals": "^17.3.0"
+  },
+  "dependencies": {
+    "core-js": "^3.48.0"
+  }
+}
